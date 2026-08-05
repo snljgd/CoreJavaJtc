@@ -8,6 +8,11 @@ class Hello{
 		this.b =b;
 		
 	}
+	@Override
+	public boolean equals(Object obj) {
+		// TODO Auto-generated method stub
+		return super.equals(obj);
+	}
 	
 }
 public class JTC5 {
